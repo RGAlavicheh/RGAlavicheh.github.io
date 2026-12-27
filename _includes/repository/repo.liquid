@@ -2,7 +2,7 @@
 {% assign repo_name = repo_url[1] %}
 <div class="repo p-2 w-100">
   <a class="repo-card d-block h-100 p-3" href="https://github.com/{{ include.repository }}">
-    <div class="repo-card-title"><i class="fa-brands fa-github"></i> {{ repo_name | replace: '-', ' ' | remove_last: '.' }}</div>
+    <div class="repo-card-title"><i class="fa-brands fa-github"></i> {{ repo_name | replace: '-', ' ' | split: '.' | first }}</div>
     <div class="repo-card-desc">{{ site.data.repositories.repo_info[repo_name] }}</div>
   </a>
 </div>
