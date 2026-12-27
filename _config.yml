@@ -7,8 +7,8 @@ first_name: Reza
 middle_name:
 last_name: Ghasemi Alavicheh
 email: r.ghasemi.reza@gmail.com
-description: > 
- PhD researcher at KU Leuven working on physical layer security, MIMO, and cell-free networks for 6G. # the ">" symbol means to ignore newlines until "footer_text:"
+description: >
+  PhD researcher at KU Leuven working on physical layer security, MIMO, and cell-free networks for 6G.
 footer_text: >
 
 keywords: 6G, Wireless communications, 5G, MIMO, cellular networks, Aerial networks # add your own keywords or leave empty
