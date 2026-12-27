@@ -11,3 +11,12 @@ github_repos:
   - RGAlavicheh/Monte-Carlo-simulation-to-show-convergence-of-an-RV
   - RGAlavicheh/MIMO-Performance-comparison
   - RGAlavicheh/Maximum-Likelihood-Estimation
+
+repo_info:
+  K-means-On-the-Association-of-Small-Cell-Base-Stations: Simulation of the paper "On the Association of Small Cell Base Stations with UAVs using Unsupervised Learning".
+  Comparing-the-ergodic-capacity-between-MISO-and-SIMO-systems.: Comparison of the ergodic capacity of MISO and SIMO systems.
+  Simulation-of-Dipole-and-Horn-antennas-by-HFSS: Magnetic parameters and E-plane and H-plane plots of dipole and horn antennas simulated in HFSS.
+  Bearing-and-Range-Estimation: Estimation of angle and delay.
+  Monte-Carlo-simulation-to-show-convergence-of-an-RV: Monte Carlo simulation showing the convergence of a random variable.
+  MIMO-Performance-comparison: Theoretical MIMO capacity with different power allocation strategies.
+  Maximum-Likelihood-Estimation: Maximum likelihood estimation of frequency.
