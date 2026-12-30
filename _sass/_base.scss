@@ -1384,3 +1384,21 @@ ninja-keys::part(ninja-input-wrapper) {
     font-size: 0.9rem;
   }
 }
+
+html[data-theme="dark"] {
+  .projects .proj-img {
+    background: transparent;
+
+    img {
+      background: #fff;
+      border-radius: 6px;
+      filter: brightness(0.88);
+    }
+  }
+
+  .bibsearch-form-input {
+    background-color: var(--global-bg-color);
+    color: var(--global-text-color);
+    border-color: var(--global-divider-color);
+  }
+}
