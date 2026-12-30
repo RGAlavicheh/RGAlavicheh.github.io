@@ -1,4 +1,5 @@
 ---
+math: false
 layout: page
 permalink: /repositories/
 title: Repositories
