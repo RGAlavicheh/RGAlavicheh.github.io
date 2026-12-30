@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: 
+subtitle: Junior R&I Engineer at IS-Wireless | Doctoral Candidate at KUL | Marie Skłodowska-Curie fellow
 
 profile:
   align: right
@@ -11,7 +11,7 @@ profile:
   more_info: >
 
 news: true # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: True # includes social icons at the bottom of the page
 ---
 
